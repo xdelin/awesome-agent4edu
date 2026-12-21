@@ -687,6 +687,7 @@ A comprehensive curated list of AI resources for education, including **Model Co
 - **[Apple Notes MCP](https://github.com/henilcalagiya/mcp-apple-notes)**
   - **Description**: Read and write Apple Notes directly. Organize lecture notes on macOS.
   - **Use Case**: Organizing class notes, syncing summaries.
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ## <a id='career-productivity'></a>Career & Productivity
 
